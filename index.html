@@ -237,6 +237,7 @@ html[lang=ar] #statement .fact{padding:calc(22*var(--u)) 0 0 calc(24*var(--u))}
 #work h2{font-size:calc(72*var(--u));line-height:1.02;font-weight:500;letter-spacing:-.035em}
 html[lang=ar] #work h2{font-size:calc(64*var(--u));line-height:1.25;letter-spacing:0}
 #work .top .cnt{font-size:calc(15*var(--u));color:var(--mute);padding-bottom:calc(10*var(--u))}
+#work{padding-top:calc(110*var(--u))}#work .top{margin-bottom:calc(32*var(--u))}
 #work .grid{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:calc(509*var(--u)) calc(337*var(--u));gap:calc(8*var(--u))}   /* both rows 16:9, so each video shows whole */
 .pj{position:relative;display:block;color:#fff;border-radius:calc(10*var(--u));overflow:hidden;background:var(--card)}
 .pj{grid-column:span 2}
@@ -594,7 +595,7 @@ html[lang=ar] #pw .msg{font-family:inherit;text-transform:none}
   .vR .th{width:56px;height:56px;border-radius:10px}
   .vR .th::after{inset:-4px;border-radius:13px;border-width:2px}
   .vR .th .lab{display:none}
-  #work{padding:72px 16px 80px}
+  #work{padding:56px 16px 80px}
   #work .top{grid-template-columns:1fr;gap:10px;margin-bottom:22px;align-items:start}
   #work .top .num,#work .top .cnt{display:none}
   #work h2,html[lang=ar] #work h2{font-size:30px;line-height:1.15}
@@ -688,18 +689,18 @@ const REEL = ['P20-osrtak-onboarding','P38-sahem-home','P54-sahem-app','P55-sahe
   'P32-intelligent-solutions-web','P56-intelligent-solutions-mobile','P50-forma-web','P4-stride-app','P15-stride-bookings']
   .map(id => ({id, p: ({osrtak:'osrtak', sahem:'sahem', intelligent:'is', forma:'forma', stride:'stride'})[id.split('-')[1]]}));
 const CASES = {
-  nu:{url:'work/nu/', cover:'nu', en:{line:'Card sorting with nine students to rebuild a university app\'s information architecture.', tags:['UX research','Card sorting','2023']},
-                                  ar:{line:'فرز البطاقات مع تسعة طلاب لإعادة بناء هيكل معلومات تطبيق جامعي.', tags:['بحث تجربة المستخدم','فرز البطاقات','2023']}},
-  osrtak:{url:'', cover:'osrtak', en:{line:'A marriage app built around safety and family involvement — 100+ screens.', tags:['iOS & Android','Freelance','2026','3 weeks']},
-                                  ar:{line:'تطبيق زواج يقوم على الأمان ومشاركة الأسرة، بأكثر من 100 شاشة.', tags:['iOS وAndroid','عمل حر','2026','3 أسابيع']}},
-  sahem:{url:'work/sahem/', cover:'sahem', en:{line:'Real-estate investing across app, website, landing page and admin.', tags:['Mobile app','Web','Admin dashboard','2025']},
-                                  ar:{line:'استثمار عقاري عبر التطبيق والموقع وصفحة الهبوط ولوحة التحكم.', tags:['تطبيق موبايل','ويب','لوحة تحكم','2025']}},
-  is:{url:'work/intelligent-solutions/', cover:'is', en:{line:'A seven-page corporate website and mobile site for a software company.', tags:['Website','Arabic RTL','Client project','2025']},
-                                  ar:{line:'موقع مؤسسي من سبع صفحات وموقع موبايل لشركة برمجيات.', tags:['موقع','عربي RTL','مشروع لعميل','2025']}},
-  forma:{url:'work/forma/', cover:'forma', en:{line:'A football platform connecting players with trainers and events.', tags:['Web platform','Client project','2025','2 months']},
-                                  ar:{line:'منصة كرة قدم تربط اللاعبين بالمدربين والفعاليات.', tags:['منصة ويب','مشروع لعميل','2025','شهران']}},
-  stride:{url:'work/stride/', cover:'stride', en:{line:'Member app, trainer app and club dashboard for one gym brand.', tags:['Member app','Trainer app','Dashboard','2025']},
-                                  ar:{line:'تطبيق للأعضاء وتطبيق للمدربين ولوحة تحكم للنادي، تحت علامة واحدة.', tags:['تطبيق الأعضاء','تطبيق المدرب','لوحة تحكم','2025']}},
+  nu:{url:'work/nu/', cover:'nu', en:{line:'Card sorting with university students to rebuild a university app\'s information architecture.', tags:['UX research','Card sorting','Information architecture']},
+                                  ar:{line:'فرز البطاقات مع طلاب الجامعة لإعادة بناء هيكل معلومات تطبيق جامعي.', tags:['بحث تجربة المستخدم','فرز البطاقات','هيكلة المعلومات']}},
+  osrtak:{url:'', cover:'osrtak', en:{line:'A marriage app built around safety and family involvement.', tags:['iOS & Android','Freelance']},
+                                  ar:{line:'تطبيق زواج يقوم على الأمان ومشاركة الأسرة.', tags:['iOS وAndroid','عمل حر']}},
+  sahem:{url:'work/sahem/', cover:'sahem', en:{line:'Real-estate investing across app, website, landing page and admin.', tags:['Mobile app','Web','Admin dashboard']},
+                                  ar:{line:'استثمار عقاري عبر التطبيق والموقع وصفحة الهبوط ولوحة التحكم.', tags:['تطبيق موبايل','ويب','لوحة تحكم']}},
+  is:{url:'work/intelligent-solutions/', cover:'is', en:{line:'A corporate website and mobile site for a software company.', tags:['Website','Arabic RTL','Client project']},
+                                  ar:{line:'موقع مؤسسي وموقع موبايل لشركة برمجيات.', tags:['موقع','عربي RTL','مشروع لعميل']}},
+  forma:{url:'work/forma/', cover:'forma', en:{line:'A football platform connecting players with trainers and events.', tags:['Web platform','Client project']},
+                                  ar:{line:'منصة كرة قدم تربط اللاعبين بالمدربين والفعاليات.', tags:['منصة ويب','مشروع لعميل']}},
+  stride:{url:'work/stride/', cover:'stride', en:{line:'Member app, trainer app and club dashboard for one gym brand.', tags:['Member app','Trainer app','Dashboard']},
+                                  ar:{line:'تطبيق للأعضاء وتطبيق للمدربين ولوحة تحكم للنادي، تحت علامة واحدة.', tags:['تطبيق الأعضاء','تطبيق المدرب','لوحة تحكم']}},
 };
 const T = {
   en:{wm:'Mahmoud', rst:'Restore', pw:'The site is off · press the switch to turn it on', pw_on:'Turn the site on', pw_off:'Turn the site off', role_s:'— UI/UX Designer', avail:'Available for freelance', l1:'EN', l2:'ع', eyebrow:'UI/UX & Product Designer',
@@ -713,7 +714,7 @@ const T = {
           ['UX Research','Interviews, usability testing, heuristic evaluation and card sorting that turn assumptions into decisions.','research','NU App'],
           ['Mobile Apps','iOS and Android apps in Arabic and English, from onboarding to developer handoff.','osrtak','Osrtak'],
           ['Websites','Company websites and landing pages, designed and built in Framer.','web','Intelligent Solutions'],
-          ['Design Systems','Figma libraries with tokens, variants, states and documentation, like the 80+ component system at NTG Clarity.','sys','Sahem']],
+          ['Design Systems','Figma libraries with tokens, variants, states and documentation, like the component system at NTG Clarity.','sys','Sahem']],
       ab_l:'About',
       ab_bio:'UI/UX and product designer with 5+ years across mobile, web and enterprise products. Now designing Saudi government platforms on DGA standards at Elm, and design systems at NTG Clarity — Arabic-first, from research to developer handoff.',
       ab_city:'Cairo, Egypt', ab_local:'Local time', ab_lang:'Arabic · English', ab_langk:'Languages',
@@ -738,7 +739,7 @@ const T = {
           ['أبحاث تجربة المستخدم','مقابلات واختبارات قابلية الاستخدام والتقييم الاستدلالي وفرز البطاقات، لتتحول الافتراضات إلى قرارات.','research','NU App'],
           ['تطبيقات الموبايل','تطبيقات iOS وAndroid بالعربية والإنجليزية، من التسجيل حتى التسليم للمطورين.','osrtak','أسرتك'],
           ['المواقع','مواقع شركات وصفحات هبوط، تصميمًا وتنفيذًا على Framer.','web','Intelligent Solutions'],
-          ['أنظمة التصميم','مكتبات Figma بالـ Tokens والمتغيرات والحالات والتوثيق، مثل نظام التصميم بأكثر من 80 مكوّنًا في NTG Clarity.','sys','Sahem']],
+          ['أنظمة التصميم','مكتبات Figma بالـ Tokens والمتغيرات والحالات والتوثيق، مثل نظام المكوّنات في NTG Clarity.','sys','Sahem']],
       ab_l:'نبذة',
       ab_bio:'مصمم UI/UX ومنتجات بخبرة تزيد على 5 سنوات في منتجات الموبايل والويب والمؤسسات. أصمم حاليًا منصات حكومية سعودية وفق معايير هيئة الحكومة الرقمية في علم، وأنظمة تصميم في NTG Clarity، بالعربية أولًا ومن البحث حتى التسليم للمطورين.',
       ab_city:'القاهرة، مصر', ab_local:'التوقيت المحلي', ab_lang:'العربية · الإنجليزية', ab_langk:'اللغات',
@@ -849,12 +850,12 @@ function render(){
   // two on top (halves), three below (equal thirds)
   const GRID = [['stride', 1, 'assets/mockups/P4-stride-app.jpg', '50% 50%'], ['sahem', 1, 'assets/mockups/P55-sahem-app-3.jpg', '50% 45%'],
                 ['is', 0, 'assets/mockups/P32-intelligent-solutions-web.jpg', '42% 45%'], ['forma', 0, 'assets/mockups/P50-forma-web.jpg', '45% 40%'], ['nu', 0, 'assets/clips/nu.jpg', '50% 50%']];
-  $('work').innerHTML = `<div class="top"><div><div class="eyebrow">${t.sel}</div><div class="num">03</div></div><h2 data-win="mask" data-d="0">${t.wk_h}</h2></div>
+  $('work').innerHTML = `<div class="top"><div><div class="eyebrow">${t.sel}</div><div class="num">03</div></div></div>
     <div class="grid">${GRID.map(([k, wide, img, pos], i) => { const w = WORK.find(x => x.k === k), c = CASES[k], d = c[LANG];
       return `<a class="pj${wide ? ' w' : ''}" id="work-${k}" href="${c.url || '#work'}" data-win="card" data-d="${.2 + i * .14}" aria-label="${w.name} — ${d.line}">
         <div class="img">${CLIPS.has(k) ? `<video muted loop playsinline preload="none" poster="assets/clips/${k}.jpg" aria-label="${w.name} — ${w.en}">${HDV && HD4K.has(k) ? `<source src="assets/clips/${k}_4k.mp4" type="video/mp4">` : `<source src="assets/clips/${k}.webm" type="video/webm"><source src="assets/clips/${k}.mp4" type="video/mp4">`}</video>` : `<img src="assets/clips/${k}.jpg" alt="${w.name} — ${w.en}" loading="lazy">`}</div>
         <div class="ov"><div class="nm">${w.name}</div><div class="ln1">${d.line}</div><div class="tags">${d.tags.map(x => `<span>${x}</span>`).join('')}</div></div></a>`; }).join('')}</div>
-    <div class="more"><a class="allp" href="projects.html"><span>${t.wk_all}</span><em>08</em>${arr2}</a></div>`;
+    <div class="more"><a class="allp" href="projects.html"><span>${t.wk_all}</span>${arr2}</a></div>`;
   const cp = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="5" width="9" height="9" rx="2"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg>';
   $('about').innerHTML = `<div class="top"><div><div class="eyebrow">${t.ab_l}</div><div class="num">06</div></div><div></div></div>
     <div class="bento">
@@ -872,7 +873,7 @@ function render(){
   tickClock(); setHands(); if (watchClock.io) { watchClock.io.disconnect(); watchClock.io = null; } watchClock();
   const SVP = {research:'assets/services/research.jpg', dash:'assets/mockups/P52-dashboards.jpg', web:'assets/mockups/P32-intelligent-solutions-web.jpg', osrtak:'assets/mockups/P54-osrtak-app.jpg', brand:'assets/mockups/P34-sahem-app.jpg', sys:'assets/mockups/P55-sahem-app-3.jpg'};
   $('services').innerHTML = `<div class="pin"><div><div class="eyebrow">${t.sv_l}</div><div class="num">04</div></div>
-    <ol>${t.sv.map((x, i) => `<li data-i="${i}"><div class="h"><b>0${i+1}</b>${x[0]}</div><div class="d">${x[1]}</div></li>`).join('')}</ol>
+    <ol>${t.sv.map((x, i) => `<li data-i="${i}"><div class="h">${x[0]}</div><div class="d">${x[1]}</div></li>`).join('')}</ol>
     <div class="pics">${t.sv.map((x, i) => `<img src="${SVP[x[2]]}" alt="${x[3] || x[0]}" loading="lazy" data-i="${i}">`).join('')}<div class="chip cap" id="svcap"></div></div></div>`;
   const IC = {behance:'<path d="M3 7h5.2c1.9 0 3 1 3 2.4 0 1-.6 1.8-1.5 2.1 1.2.3 1.9 1.2 1.9 2.4 0 1.7-1.3 2.9-3.4 2.9H3zM3 11.6h4.6M15 8.5h5M14.2 13.6h7c0-2.3-1.4-3.7-3.5-3.7s-3.5 1.6-3.5 3.6 1.4 3.6 3.5 3.6c1.5 0 2.6-.7 3.1-1.8"/>',
     linkedin:'<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5V17M8 7.5v.01M11.5 17v-6.5M11.5 13.2c0-1.6 1-2.8 2.5-2.8s2.5 1 2.5 2.8V17"/>',
