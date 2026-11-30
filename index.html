@@ -788,14 +788,14 @@ const NM = (() => {
 const ORBS = [
   {k:'stride',  name:'Stride',  href:'work/stride/'},
   {k:'sahem',   name:'Sahem',   href:'work/sahem/'},
-  {k:'osrtak',  name:'Osrtak',  href:'#work-osrtak'},
+  {k:'osrtak',  name:'Osrtak',  href:'#work-osrtak', v:3},
   {k:'is',      name:'Intelligent Solutions', href:'work/intelligent-solutions/'},
-  {k:'elevate', name:'Elevate', href:'work/elevate/'},
+  {k:'elevate', name:'Elevate', href:'work/elevate/', v:3},
 ];
 const VARIANTS = {
   o: t => `<div class="vO">
       <div class="stage3d" data-in="fade" data-d="2.2"><div class="ring" id="ring">${[[0, 1, 2, 3, 4, 0, 1, 2, 3, 4].map(j => ORBS[j])].map(FILMS => FILMS.map((o, j) => { const c = FILMS.indexOf(o) !== j; return `<div class="orb" role="img" aria-label="${o.name}"${c ? ' aria-hidden="true"' : ''}>
-          <video muted loop playsinline preload="${PAGE ? 'none' : 'auto'}" draggable="false" data-k="${o.k}" poster="assets/hero/${o.k}.jpg"><source src="assets/hero/${o.k}.mp4" type="video/mp4"><source src="assets/hero/${o.k}.webm" type="video/webm"></video></div>`; }).join('')).join('')}</div></div>
+          <video muted loop playsinline preload="${PAGE ? 'none' : 'auto'}" draggable="false" data-k="${o.k}" poster="assets/hero/${o.k}.jpg?v=${o.v || 1}"><source src="assets/hero/${o.k}.mp4?v=${o.v || 1}" type="video/mp4"><source src="assets/hero/${o.k}.webm?v=${o.v || 1}" type="video/webm"></video></div>`; }).join('')).join('')}</div></div>
       <div class="txt" data-in="rise" data-d="2.8"><p class="a">${t.me} — ${t.eyebrow}</p><p class="b">${t.lede}</p></div>
       <a class="cta go" href="#reel" data-in="fade" data-d="3.2">${t.cta}${arrow}</a>
     </div>`,
